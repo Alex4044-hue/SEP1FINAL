@@ -1,0 +1,64 @@
+{
+  "trades": [
+    {
+      "price": 25,
+      "description": "Axe",
+      "user": {
+        "name": "Jack",
+        "balance": 150,
+        "activity": false,
+        "boost": 0
+      }
+    },
+    {
+      "price": 50,
+      "description": "Sheep",
+      "user": {
+        "name": "Meredith",
+        "balance": 300,
+        "activity": false,
+        "boost": 0
+      }
+    },
+    {
+      "price": 15,
+      "description": "Wool jumper",
+      "user": {
+        "name": "Anna",
+        "balance": 250,
+        "activity": false,
+        "boost": 0
+      }
+    },
+    {
+      "price": 75,
+      "description": "Firewood",
+      "user": {
+        "name": "John",
+        "balance": 200,
+        "activity": false,
+        "boost": 0
+      }
+    },
+    {
+      "price": 100,
+      "description": "Winter  boots",
+      "user": {
+        "name": "Thomas",
+        "balance": 50,
+        "activity": false,
+        "boost": 0
+      }
+    },
+    {
+      "price": 80,
+      "description": "Window cleaning",
+      "user": {
+        "name": "Gregory",
+        "balance": 100,
+        "activity": false,
+        "boost": 0
+      }
+    }
+  ]
+}

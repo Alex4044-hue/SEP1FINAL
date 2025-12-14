@@ -1,0 +1,35 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <meta charset="UTF-8"> 
+    <link rel="stylesheet" type="text/css" href="styletasks.css"> 
+    <title>Tasks</title>
+</head> 
+<body> 
+    <header>
+        <div class="NameSection">
+            <p class="Name">Cloverville</p>
+            <select class="dropdown-nav" onchange="location.href=this.value;">
+                <option value="">Tasks</option>
+                <option value="index.html">Home</option>
+                <option value="trades.html">Trade offers</option>
+                <option value="green.html">Green points</option>
+            </select>
+        </div>
+    </header>
+    <article> 
+        <div>
+            <h2>Personal Tasks</h2>
+            <div id="personalTasksContainer">
+            </div>
+        </div>
+
+        <div>
+            <h2>Green Tasks</h2>
+            <div id="greenTasksContainer">
+            </div>
+        </div>
+    </article>
+    <script src="code.js"></script>
+</body>
+</html>

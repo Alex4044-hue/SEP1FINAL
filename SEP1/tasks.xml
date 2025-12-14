@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<TaskList>
+  <tasks>
+    <reward>100</reward>
+    <description>Ride bicycle for a week</description>
+  </tasks>
+  <tasks>
+    <reward>50</reward>
+    <description>Eat vegan for a week</description>
+  </tasks>
+  <tasks>
+    <reward>200</reward>
+    <description>Recycle for a week</description>
+  </tasks>
+</TaskList>

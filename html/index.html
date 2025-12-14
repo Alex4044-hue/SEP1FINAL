@@ -1,0 +1,47 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <meta charset="UTF-8"> 
+    <link rel="stylesheet" type="text/css" href="style.css"> 
+    <title>Home</title>
+</head> 
+<body> 
+    <header>
+        <div class="NameSection">
+        <p class="Name">Cloverville</p>
+        <select class="dropdown-nav" onchange="location.href=this.value;">
+            <option value="">Home</option>
+            <option value="tasks.html">Tasks</option>
+            <option value="trades.html">Trade Offers</option>
+            <option value="green.html">Green Points</option>
+        </select>
+        </div>
+        <div class="HeaderDescription"><h1 style="font-size: 64pt;">Who are we?</h1>
+        Cloverville is the greenest village in the world, focused on making a real change one step at a time. We make small choices in our everyday life that have a significant impact in the world we live in.
+        </div>
+    </header>
+    <article class="MenuGrid">
+    <a href="trades.html" class="MenuButton">
+        <div>
+            <p class="TradeOffer">Trade offers</p>
+            <p class="ParagraphTO">We believe in rewarding our people, here is a list of all the trade offers available</p>
+        </div>
+    </a>
+
+    <a href="green.html" class="MenuButton">
+        <div>
+            <p class="GreenPoint">Green points</p>
+            <p class="ParagraphGP">Teamwork has always been the way to go, look at all the progress that has been made so far</p>
+        </div>
+    </a>
+
+    <a href="tasks.html" class="MenuButton">
+        <div>
+            <p class="TasksAndGreenTask">Tasks and green tasks</p>
+            <p class="ParagraphTAGT">Everyone can help do their part. Check out the full list of tasks and see how you can help</p>
+        </div>
+    </a>
+    </article>
+    <script src="code.js"></script>
+</body>
+</html>

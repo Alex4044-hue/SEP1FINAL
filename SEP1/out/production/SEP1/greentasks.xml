@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<GreenTaskList>
+  <tasks>
+    <reward>100</reward>
+    <total>0</total>
+    <description>Cook communal dinner</description>
+  </tasks>
+  <tasks>
+    <reward>150</reward>
+    <total>0</total>
+    <description>Take care of green spaces</description>
+  </tasks>
+  <tasks>
+    <reward>100</reward>
+    <total>0</total>
+    <description>Tidy up the workshop</description>
+  </tasks>
+</GreenTaskList>

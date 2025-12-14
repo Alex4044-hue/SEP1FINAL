@@ -1,0 +1,36 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <meta charset="UTF-8"> 
+    <link rel="stylesheet" type="text/css" href="stylegreen.css"> 
+    <title>Green points</title>
+</head> 
+<body> 
+  <header>
+      <div class="NameSection">
+      <p class="Name"> Cloverville</p>
+      <select class="dropdown-nav" onchange="location.href=this.value;">
+        <option value="">Green points</option>
+        <option value="index.html">Home</option>
+        <option value="tasks.html">Tasks</option>
+        <option value="trades.html">Trade offers</option>
+      </select>
+      </div>
+  </header>
+  <article>
+    <div class="points">
+      <p class="HeaderPoints"><b>Green Points Progress</b></p>
+      <p class="HeaderParagraph">Earn green points by completing eco-friendly tasks and contributing to a sustainable community. Track your progress below!</p>
+    </div>
+
+    <div class="number">
+      <h1 id="pointCount">0</h1>
+      <div class="container">
+        <div class="bar" id="progress"></div>
+      </div>
+      <a href="tasks.html">Check out how you can help</a>
+    </div>
+    <script src="code.js"></script>
+  </article>
+  </body>
+</html>

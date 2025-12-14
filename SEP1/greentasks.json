@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "description": "Cook communal dinner",
+      "reward": 100,
+      "total": 0
+    },
+    {
+      "description": "Take care of green spaces",
+      "reward": 150,
+      "total": 0
+    },
+    {
+      "description": "Tidy up the workshop",
+      "reward": 100,
+      "total": 0
+    }
+  ]
+}

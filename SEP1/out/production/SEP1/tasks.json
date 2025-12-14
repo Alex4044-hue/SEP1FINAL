@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "description": "Ride bicycle for a week",
+      "reward": 100
+    },
+    {
+      "description": "Eat vegan for a week",
+      "reward": 50
+    },
+    {
+      "description": "Recycle for a week",
+      "reward": 200
+    }
+  ]
+}

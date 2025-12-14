@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<TradeOfferList>
+  <trades>
+    <price>25</price>
+    <description>Axe</description>
+    <user>
+      <balance>150</balance>
+      <activity>false</activity>
+      <name>Jack</name>
+      <boost>0</boost>
+    </user>
+  </trades>
+  <trades>
+    <price>50</price>
+    <description>Sheep</description>
+    <user>
+      <balance>300</balance>
+      <activity>false</activity>
+      <name>Meredith</name>
+      <boost>0</boost>
+    </user>
+  </trades>
+  <trades>
+    <price>15</price>
+    <description>Wool jumper</description>
+    <user>
+      <balance>250</balance>
+      <activity>false</activity>
+      <name>Anna</name>
+      <boost>0</boost>
+    </user>
+  </trades>
+  <trades>
+    <price>75</price>
+    <description>Firewood</description>
+    <user>
+      <balance>200</balance>
+      <activity>false</activity>
+      <name>John</name>
+      <boost>0</boost>
+    </user>
+  </trades>
+  <trades>
+    <price>100</price>
+    <description>Winter  boots</description>
+    <user>
+      <balance>50</balance>
+      <activity>false</activity>
+      <name>Thomas</name>
+      <boost>0</boost>
+    </user>
+  </trades>
+  <trades>
+    <price>80</price>
+    <description>Window cleaning</description>
+    <user>
+      <balance>100</balance>
+      <activity>false</activity>
+      <name>Gregory</name>
+      <boost>0</boost>
+    </user>
+  </trades>
+</TradeOfferList>

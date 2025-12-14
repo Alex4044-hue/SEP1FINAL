@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "name": "John",
+      "balance": 200,
+      "activity": false,
+      "boost": 0
+    },
+    {
+      "name": "Meredith",
+      "balance": 300,
+      "activity": false,
+      "boost": 0
+    },
+    {
+      "name": "Jack",
+      "balance": 150,
+      "activity": false,
+      "boost": 0
+    },
+    {
+      "name": "Anna",
+      "balance": 250,
+      "activity": false,
+      "boost": 0
+    },
+    {
+      "name": "Thomas",
+      "balance": 50,
+      "activity": false,
+      "boost": 0
+    },
+    {
+      "name": "Sadie",
+      "balance": 400,
+      "activity": false,
+      "boost": 0
+    },
+    {
+      "name": "Gregory",
+      "balance": 100,
+      "activity": false,
+      "boost": 0
+    }
+  ]
+}

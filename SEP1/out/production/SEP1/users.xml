@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<UserList>
+  <users>
+    <balance>200</balance>
+    <activity>false</activity>
+    <name>John</name>
+    <boost>0</boost>
+  </users>
+  <users>
+    <balance>300</balance>
+    <activity>false</activity>
+    <name>Meredith</name>
+    <boost>0</boost>
+  </users>
+  <users>
+    <balance>150</balance>
+    <activity>false</activity>
+    <name>Jack</name>
+    <boost>0</boost>
+  </users>
+  <users>
+    <balance>250</balance>
+    <activity>false</activity>
+    <name>Anna</name>
+    <boost>0</boost>
+  </users>
+  <users>
+    <balance>50</balance>
+    <activity>false</activity>
+    <name>Thomas</name>
+    <boost>0</boost>
+  </users>
+  <users>
+    <balance>400</balance>
+    <activity>false</activity>
+    <name>Sadie</name>
+    <boost>0</boost>
+  </users>
+  <users>
+    <balance>100</balance>
+    <activity>false</activity>
+    <name>Gregory</name>
+    <boost>0</boost>
+  </users>
+</UserList>
